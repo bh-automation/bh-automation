@@ -23,6 +23,11 @@ I build workflow automation that is **tested, auditable and privacy-conscious** 
 
 **Proof:** 356 automated tests · CI on Windows and Ubuntu, Python 3.12 / 3.13, PowerShell 5.1 / 7 · separate read-only and write OAuth profiles · secret scan and static forbidden-API scan as release gates · tagged v1.0.0
 
+### [SENTINEL · Mobile security with test design](https://github.com/bh-automation/sentinel)
+**Problem:** How do you tell whether a mobile security setting works as intended? **Approach:** I applied inspection planning from industrial maintenance to a personal GrapheneOS project. Two test designs cover VPN/DNS and app permissions. A third exercise uses hypothetical defects to show when to stop, correct and retest.
+
+**Evidence:** I ran the first two designs on several devices (owner-confirmed). One separate USB-C charging check includes a date and expected and observed results. CI checks the files. The [evidence register](https://github.com/bh-automation/sentinel/blob/main/docs/EVIDENCE_REGISTER.md) records the status of key claims. Documentation in German, device details private.
+
 ## Verified stack
 
 Python · JavaScript · PowerShell · n8n · Google Sheets · Outlook / Office add-ins · Gmail API · GitHub Actions · CI/CD · automated and E2E testing · CodeQL · GitHub Pages · technical documentation
